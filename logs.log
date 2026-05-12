@@ -682628,3 +682628,411 @@ dtype: int64}],
 2026-05-12 16:40:21,258:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
   warnings.warn("Variables are collinear")
 
+2026-05-12 16:40:21,298:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,301:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,316:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,319:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,328:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,329:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,339:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,341:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,374:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,382:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,391:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,394:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,400:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,430:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,445:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,453:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,484:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,486:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,491:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,493:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,516:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,518:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,520:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,526:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,585:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,586:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,676:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,682:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,688:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,695:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,717:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,722:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,725:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,725:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,752:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,752:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,767:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,777:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,778:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,778:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,789:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,802:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,810:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,882:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,884:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,885:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,885:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,890:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,894:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,896:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,902:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,935:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,939:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,969:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:21,978:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:22,041:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:22,044:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:22,045:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:22,048:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:22,053:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:22,054:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:22,060:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:22,063:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:22,064:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:22,064:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:22,074:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:22,075:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:22,127:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:22,128:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:22,170:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:22,171:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:22,198:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:22,204:INFO:best_params: {'actual_estimator__reg_param': 0.9880823314914811}
+2026-05-12 16:40:22,209:INFO:Hyperparameter search completed
+2026-05-12 16:40:22,209:INFO:SubProcess create_model() called ==================================
+2026-05-12 16:40:22,210:INFO:Initializing create_model()
+2026-05-12 16:40:22,210:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x33ea0c090>, estimator=QuadraticDiscriminantAnalysis(priors=None, reg_param=0.0,
+                              store_covariance=False, tol=0.0001), fold=StratifiedKFold(n_splits=5, random_state=42, shuffle=True), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=True, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x35147aa10>, model_only=True, return_train_score=False, error_score=0.0, kwargs={'reg_param': 0.9880823314914811})
+2026-05-12 16:40:22,210:INFO:Checking exceptions
+2026-05-12 16:40:22,210:INFO:Importing libraries
+2026-05-12 16:40:22,210:INFO:Copying training dataset
+2026-05-12 16:40:22,211:INFO:Defining folds
+2026-05-12 16:40:22,211:INFO:Declaring metric variables
+2026-05-12 16:40:22,212:INFO:Importing untrained model
+2026-05-12 16:40:22,212:INFO:Declaring custom model
+2026-05-12 16:40:22,214:INFO:Quadratic Discriminant Analysis Imported successfully
+2026-05-12 16:40:22,215:INFO:Starting cross validation
+2026-05-12 16:40:22,216:INFO:Cross validating with StratifiedKFold(n_splits=5, random_state=42, shuffle=True), n_jobs=-1
+2026-05-12 16:40:22,238:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:22,240:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:22,247:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:22,248:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:22,248:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:22,248:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:22,249:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:22,249:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:22,250:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:22,250:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:22,251:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:22,257:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:22,258:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:22,258:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:22,258:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:22,259:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:22,259:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:22,259:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:22,259:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:22,260:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:22,272:INFO:Calculating mean and std
+2026-05-12 16:40:22,272:INFO:Creating metrics dataframe
+2026-05-12 16:40:22,274:INFO:Finalizing model
+2026-05-12 16:40:22,294:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:22,300:INFO:Uploading results into container
+2026-05-12 16:40:22,300:INFO:Uploading model into container now
+2026-05-12 16:40:22,300:INFO:_master_model_container: 22
+2026-05-12 16:40:22,300:INFO:_display_container: 7
+2026-05-12 16:40:22,301:INFO:QuadraticDiscriminantAnalysis(priors=None, reg_param=0.9880823314914811,
+                              store_covariance=False, tol=0.0001)
+2026-05-12 16:40:22,301:INFO:create_model() successfully completed......................................
+2026-05-12 16:40:22,387:INFO:SubProcess create_model() end ==================================
+2026-05-12 16:40:22,387:INFO:choose_better activated
+2026-05-12 16:40:22,388:INFO:SubProcess create_model() called ==================================
+2026-05-12 16:40:22,388:INFO:Initializing create_model()
+2026-05-12 16:40:22,388:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x33ea0c090>, estimator=QuadraticDiscriminantAnalysis(priors=None, reg_param=0.0,
+                              store_covariance=False, tol=0.0001), fold=StratifiedKFold(n_splits=5, random_state=42, shuffle=True), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-05-12 16:40:22,388:INFO:Checking exceptions
+2026-05-12 16:40:22,389:INFO:Importing libraries
+2026-05-12 16:40:22,389:INFO:Copying training dataset
+2026-05-12 16:40:22,390:INFO:Defining folds
+2026-05-12 16:40:22,390:INFO:Declaring metric variables
+2026-05-12 16:40:22,390:INFO:Importing untrained model
+2026-05-12 16:40:22,390:INFO:Declaring custom model
+2026-05-12 16:40:22,390:INFO:Quadratic Discriminant Analysis Imported successfully
+2026-05-12 16:40:22,390:INFO:Starting cross validation
+2026-05-12 16:40:22,390:INFO:Cross validating with StratifiedKFold(n_splits=5, random_state=42, shuffle=True), n_jobs=-1
+2026-05-12 16:40:22,411:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:22,411:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:22,413:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:22,419:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:22,419:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:22,419:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:22,420:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:22,420:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:22,420:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:22,421:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:22,421:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:22,422:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:22,422:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:22,423:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:22,427:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:22,428:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:22,428:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:22,429:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:22,429:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:22,429:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:22,442:INFO:Calculating mean and std
+2026-05-12 16:40:22,442:INFO:Creating metrics dataframe
+2026-05-12 16:40:22,442:INFO:Finalizing model
+2026-05-12 16:40:22,457:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-05-12 16:40:22,458:INFO:Uploading results into container
+2026-05-12 16:40:22,458:INFO:Uploading model into container now
+2026-05-12 16:40:22,458:INFO:_master_model_container: 23
+2026-05-12 16:40:22,458:INFO:_display_container: 8
+2026-05-12 16:40:22,458:INFO:QuadraticDiscriminantAnalysis(priors=None, reg_param=0.0,
+                              store_covariance=False, tol=0.0001)
+2026-05-12 16:40:22,458:INFO:create_model() successfully completed......................................
+2026-05-12 16:40:22,532:INFO:SubProcess create_model() end ==================================
+2026-05-12 16:40:22,532:INFO:QuadraticDiscriminantAnalysis(priors=None, reg_param=0.0,
+                              store_covariance=False, tol=0.0001) result for MCC is 0.5166
+2026-05-12 16:40:22,532:INFO:QuadraticDiscriminantAnalysis(priors=None, reg_param=0.9880823314914811,
+                              store_covariance=False, tol=0.0001) result for MCC is 0.4032
+2026-05-12 16:40:22,532:INFO:QuadraticDiscriminantAnalysis(priors=None, reg_param=0.0,
+                              store_covariance=False, tol=0.0001) is best model
+2026-05-12 16:40:22,532:INFO:choose_better completed
+2026-05-12 16:40:22,532:INFO:Original model was better than the tuned model, hence it will be returned. NOTE: The display metrics are for the tuned model (not the original one).
+2026-05-12 16:40:22,535:INFO:_master_model_container: 23
+2026-05-12 16:40:22,535:INFO:_display_container: 7
+2026-05-12 16:40:22,535:INFO:QuadraticDiscriminantAnalysis(priors=None, reg_param=0.0,
+                              store_covariance=False, tol=0.0001)
+2026-05-12 16:40:22,535:INFO:tune_model() successfully completed......................................
