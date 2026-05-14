@@ -683036,3 +683036,288 @@ dtype: int64}],
 2026-05-12 16:40:22,535:INFO:QuadraticDiscriminantAnalysis(priors=None, reg_param=0.0,
                               store_covariance=False, tol=0.0001)
 2026-05-12 16:40:22,535:INFO:tune_model() successfully completed......................................
+2026-05-12 16:40:38,367:INFO:Initializing predict_model()
+2026-05-12 16:40:38,367:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x33ea0c090>, estimator=QuadraticDiscriminantAnalysis(priors=None, reg_param=0.0,
+                              store_covariance=False, tol=0.0001), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x35147d620>)
+2026-05-12 16:40:38,367:INFO:Checking exceptions
+2026-05-12 16:40:38,367:INFO:Preloading libraries
+2026-05-12 16:40:38,421:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:38,422:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:38,422:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:40:41,468:INFO:Initializing predict_model()
+2026-05-12 16:40:41,468:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x33ea0c090>, estimator=QuadraticDiscriminantAnalysis(priors=None, reg_param=0.0,
+                              store_covariance=False, tol=0.0001), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x350d71260>)
+2026-05-12 16:40:41,468:INFO:Checking exceptions
+2026-05-12 16:40:41,468:INFO:Preloading libraries
+2026-05-12 16:40:41,469:INFO:Set up data.
+2026-05-12 16:40:41,472:INFO:Set up index.
+2026-05-12 16:40:41,604:INFO:Initializing predict_model()
+2026-05-12 16:40:41,604:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x33ea0c090>, estimator=QuadraticDiscriminantAnalysis(priors=None, reg_param=0.0,
+                              store_covariance=False, tol=0.0001), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x350d70220>)
+2026-05-12 16:40:41,604:INFO:Checking exceptions
+2026-05-12 16:40:41,604:INFO:Preloading libraries
+2026-05-12 16:40:41,604:INFO:Set up data.
+2026-05-12 16:40:41,605:INFO:Set up index.
+2026-05-12 16:41:07,139:INFO:Initializing create_model()
+2026-05-12 16:41:07,139:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x33ea0c090>, estimator=catboost, fold=None, round=4, cross_validation=True, predict=True, fit_kwargs=None, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=True, system=True, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-05-12 16:41:07,139:INFO:Checking exceptions
+2026-05-12 16:41:07,145:INFO:Importing libraries
+2026-05-12 16:41:07,145:INFO:Copying training dataset
+2026-05-12 16:41:07,147:INFO:Defining folds
+2026-05-12 16:41:07,147:INFO:Declaring metric variables
+2026-05-12 16:41:07,148:INFO:Importing untrained model
+2026-05-12 16:41:07,149:INFO:CatBoost Classifier Imported successfully
+2026-05-12 16:41:07,152:INFO:Starting cross validation
+2026-05-12 16:41:07,152:INFO:Cross validating with StratifiedKFold(n_splits=5, random_state=42, shuffle=True), n_jobs=-1
+2026-05-12 16:41:07,602:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:07,602:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:07,603:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:07,606:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:07,606:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:07,607:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:07,608:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:07,609:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:07,609:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:07,612:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:07,613:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:07,613:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:07,635:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:07,636:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:07,636:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:07,643:INFO:Calculating mean and std
+2026-05-12 16:41:07,643:INFO:Creating metrics dataframe
+2026-05-12 16:41:07,645:INFO:Finalizing model
+2026-05-12 16:41:08,062:INFO:Uploading results into container
+2026-05-12 16:41:08,062:INFO:Uploading model into container now
+2026-05-12 16:41:08,065:INFO:_master_model_container: 24
+2026-05-12 16:41:08,065:INFO:_display_container: 9
+2026-05-12 16:41:08,065:INFO:CatBoostClassifier(border_count=254, random_state=42, task_type='CPU', verbose=False)
+2026-05-12 16:41:08,065:INFO:create_model() successfully completed......................................
+2026-05-12 16:41:08,150:INFO:Initializing tune_model()
+2026-05-12 16:41:08,150:INFO:tune_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x33ea0c090>, estimator=CatBoostClassifier(border_count=254, random_state=42, task_type='CPU', verbose=False), fold=None, round=4, n_iter=100, custom_grid=None, optimize=mcc, custom_scorer=None, search_library=optuna, search_algorithm=None, early_stopping=False, early_stopping_max_iters=10, choose_better=True, fit_kwargs=None, groups=None, return_tuner=False, verbose=True, tuner_verbose=True, return_train_score=False, kwargs={})
+2026-05-12 16:41:08,150:INFO:Checking exceptions
+2026-05-12 16:41:08,150:INFO:Soft dependency imported: optuna: 4.8.0
+2026-05-12 16:41:08,154:INFO:Copying training dataset
+2026-05-12 16:41:08,155:INFO:Checking base model
+2026-05-12 16:41:08,155:INFO:Base model : CatBoost Classifier
+2026-05-12 16:41:08,156:INFO:Declaring metric variables
+2026-05-12 16:41:08,157:INFO:Defining Hyperparameters
+2026-05-12 16:41:08,257:INFO:Tuning with n_jobs=-1
+2026-05-12 16:41:08,258:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/optuna/_experimental.py:33: ExperimentalWarning: Argument ``multivariate`` is an experimental feature. The interface can change in the future.
+  optuna_warn(
+
+2026-05-12 16:41:08,258:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/optuna/_experimental.py:33: ExperimentalWarning: Argument ``constant_liar`` is an experimental feature. The interface can change in the future.
+  optuna_warn(
+
+2026-05-12 16:41:08,258:INFO:Initializing optuna.integration.OptunaSearchCV
+2026-05-12 16:41:08,258:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/pycaret/internal/pycaret_experiment/supervised_experiment.py:2458: ExperimentalWarning: OptunaSearchCV is experimental (supported from v0.17.0). The interface can change in the future.
+  model_grid = optuna.integration.OptunaSearchCV(  # type: ignore
+
+2026-05-12 16:41:23,928:INFO:best_params: {'actual_estimator__eta': 3.866745430823978e-05, 'actual_estimator__depth': 5, 'actual_estimator__n_estimators': 202, 'actual_estimator__random_strength': 0.5300495235783922, 'actual_estimator__l2_leaf_reg': 139}
+2026-05-12 16:41:23,930:INFO:Hyperparameter search completed
+2026-05-12 16:41:23,930:INFO:SubProcess create_model() called ==================================
+2026-05-12 16:41:23,930:INFO:Initializing create_model()
+2026-05-12 16:41:23,930:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x33ea0c090>, estimator=CatBoostClassifier(border_count=254, random_state=42, task_type='CPU', verbose=False), fold=StratifiedKFold(n_splits=5, random_state=42, shuffle=True), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=True, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x33e5a8210>, model_only=True, return_train_score=False, error_score=0.0, kwargs={'eta': 3.866745430823978e-05, 'depth': 5, 'n_estimators': 202, 'random_strength': 0.5300495235783922, 'l2_leaf_reg': 139})
+2026-05-12 16:41:23,930:INFO:Checking exceptions
+2026-05-12 16:41:23,930:INFO:Importing libraries
+2026-05-12 16:41:23,930:INFO:Copying training dataset
+2026-05-12 16:41:23,931:INFO:Defining folds
+2026-05-12 16:41:23,931:INFO:Declaring metric variables
+2026-05-12 16:41:23,932:INFO:Importing untrained model
+2026-05-12 16:41:23,932:INFO:Declaring custom model
+2026-05-12 16:41:23,933:INFO:CatBoost Classifier Imported successfully
+2026-05-12 16:41:23,935:INFO:Starting cross validation
+2026-05-12 16:41:23,935:INFO:Cross validating with StratifiedKFold(n_splits=5, random_state=42, shuffle=True), n_jobs=-1
+2026-05-12 16:41:24,025:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:24,025:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:24,026:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:24,029:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:24,029:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:24,029:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:24,030:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:24,030:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:24,030:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:24,036:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:24,036:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:24,037:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:24,038:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:24,039:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:24,039:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:24,044:INFO:Calculating mean and std
+2026-05-12 16:41:24,045:INFO:Creating metrics dataframe
+2026-05-12 16:41:24,046:INFO:Finalizing model
+2026-05-12 16:41:24,122:INFO:Uploading results into container
+2026-05-12 16:41:24,122:INFO:Uploading model into container now
+2026-05-12 16:41:24,122:INFO:_master_model_container: 25
+2026-05-12 16:41:24,122:INFO:_display_container: 10
+2026-05-12 16:41:24,122:INFO:CatBoostClassifier(border_count=254, depth=5, eta=3.866745430823978e-05, l2_leaf_reg=139, n_estimators=202, random_state=42, random_strength=0.5300495235783922, task_type='CPU', verbose=False)
+2026-05-12 16:41:24,122:INFO:create_model() successfully completed......................................
+2026-05-12 16:41:24,195:INFO:SubProcess create_model() end ==================================
+2026-05-12 16:41:24,195:INFO:choose_better activated
+2026-05-12 16:41:24,196:INFO:SubProcess create_model() called ==================================
+2026-05-12 16:41:24,196:INFO:Initializing create_model()
+2026-05-12 16:41:24,196:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x33ea0c090>, estimator=CatBoostClassifier(border_count=254, random_state=42, task_type='CPU', verbose=False), fold=StratifiedKFold(n_splits=5, random_state=42, shuffle=True), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-05-12 16:41:24,196:INFO:Checking exceptions
+2026-05-12 16:41:24,197:INFO:Importing libraries
+2026-05-12 16:41:24,197:INFO:Copying training dataset
+2026-05-12 16:41:24,198:INFO:Defining folds
+2026-05-12 16:41:24,198:INFO:Declaring metric variables
+2026-05-12 16:41:24,198:INFO:Importing untrained model
+2026-05-12 16:41:24,198:INFO:Declaring custom model
+2026-05-12 16:41:24,198:INFO:CatBoost Classifier Imported successfully
+2026-05-12 16:41:24,198:INFO:Starting cross validation
+2026-05-12 16:41:24,199:INFO:Cross validating with StratifiedKFold(n_splits=5, random_state=42, shuffle=True), n_jobs=-1
+2026-05-12 16:41:24,618:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:24,619:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:24,620:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:24,625:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:24,625:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:24,626:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:24,626:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:24,626:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:24,627:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:24,628:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:24,628:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:24,629:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:24,643:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:24,643:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:24,644:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:24,645:INFO:Calculating mean and std
+2026-05-12 16:41:24,645:INFO:Creating metrics dataframe
+2026-05-12 16:41:24,646:INFO:Finalizing model
+2026-05-12 16:41:25,044:INFO:Uploading results into container
+2026-05-12 16:41:25,044:INFO:Uploading model into container now
+2026-05-12 16:41:25,044:INFO:_master_model_container: 26
+2026-05-12 16:41:25,044:INFO:_display_container: 11
+2026-05-12 16:41:25,044:INFO:CatBoostClassifier(border_count=254, random_state=42, task_type='CPU', verbose=False)
+2026-05-12 16:41:25,044:INFO:create_model() successfully completed......................................
+2026-05-12 16:41:25,117:INFO:SubProcess create_model() end ==================================
+2026-05-12 16:41:25,117:INFO:CatBoostClassifier(border_count=254, random_state=42, task_type='CPU', verbose=False) result for MCC is 0.3325
+2026-05-12 16:41:25,117:INFO:CatBoostClassifier(border_count=254, depth=5, eta=3.866745430823978e-05, l2_leaf_reg=139, n_estimators=202, random_state=42, random_strength=0.5300495235783922, task_type='CPU', verbose=False) result for MCC is 0.5068
+2026-05-12 16:41:25,117:INFO:CatBoostClassifier(border_count=254, depth=5, eta=3.866745430823978e-05, l2_leaf_reg=139, n_estimators=202, random_state=42, random_strength=0.5300495235783922, task_type='CPU', verbose=False) is best model
+2026-05-12 16:41:25,117:INFO:choose_better completed
+2026-05-12 16:41:25,119:INFO:_master_model_container: 26
+2026-05-12 16:41:25,120:INFO:_display_container: 10
+2026-05-12 16:41:25,120:INFO:CatBoostClassifier(border_count=254, depth=5, eta=3.866745430823978e-05, l2_leaf_reg=139, n_estimators=202, random_state=42, random_strength=0.5300495235783922, task_type='CPU', verbose=False)
+2026-05-12 16:41:25,120:INFO:tune_model() successfully completed......................................
+2026-05-12 16:41:31,704:INFO:Initializing predict_model()
+2026-05-12 16:41:31,704:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x33ea0c090>, estimator=CatBoostClassifier(border_count=254, depth=5, eta=3.866745430823978e-05, l2_leaf_reg=139, n_estimators=202, random_state=42, random_strength=0.5300495235783922, task_type='CPU', verbose=False), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x35147c540>)
+2026-05-12 16:41:31,704:INFO:Checking exceptions
+2026-05-12 16:41:31,704:INFO:Preloading libraries
+2026-05-12 16:41:31,750:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:31,751:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:31,751:WARNING:/opt/anaconda3/envs/ml-env/lib/python3.11/site-packages/sklearn/metrics/_classification.py:1561: UserWarning: Note that pos_label (set to 'Toxic') is ignored when average != 'binary' (got 'weighted'). You may use labels=[pos_label] to specify a single positive class.
+  warnings.warn(
+
+2026-05-12 16:41:35,140:INFO:Initializing predict_model()
+2026-05-12 16:41:35,140:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x33ea0c090>, estimator=CatBoostClassifier(border_count=254, depth=5, eta=3.866745430823978e-05, l2_leaf_reg=139, n_estimators=202, random_state=42, random_strength=0.5300495235783922, task_type='CPU', verbose=False), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x351402020>)
+2026-05-12 16:41:35,140:INFO:Checking exceptions
+2026-05-12 16:41:35,140:INFO:Preloading libraries
+2026-05-12 16:41:35,142:INFO:Set up data.
+2026-05-12 16:41:35,144:INFO:Set up index.
+2026-05-12 16:41:35,265:INFO:Initializing predict_model()
+2026-05-12 16:41:35,265:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x33ea0c090>, estimator=CatBoostClassifier(border_count=254, depth=5, eta=3.866745430823978e-05, l2_leaf_reg=139, n_estimators=202, random_state=42, random_strength=0.5300495235783922, task_type='CPU', verbose=False), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x3407e7560>)
+2026-05-12 16:41:35,265:INFO:Checking exceptions
+2026-05-12 16:41:35,265:INFO:Preloading libraries
+2026-05-12 16:41:35,266:INFO:Set up data.
+2026-05-12 16:41:35,267:INFO:Set up index.
