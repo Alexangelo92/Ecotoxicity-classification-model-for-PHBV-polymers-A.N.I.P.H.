@@ -3,6 +3,7 @@
 A machine learning pipeline for predicting the ecotoxicity of PHBV-based polymers using a Gradient Boosting Classifier. Developed as part of the ANIPH research project at the School of Chemical Engineers, NTUA.
 
 ## Repository Structure
+'''
 ├── data/
 │   ├── ecotoxicity_data.csv           # Full curated dataset
 │   ├── ecotoxicity_database.xlsx      # Raw ecotoxicity database
@@ -21,7 +22,7 @@ A machine learning pipeline for predicting the ecotoxicity of PHBV-based polymer
 │   ├── shap_bar_plot_Ecotoxicity Model.png
 │   └── shap_beeswarm_plot_Ecotoxicity Model.png
 └── .gitignore
-
+'''
 ## Author
 
 Alexandros Angelis — NTUA, School of Chemical Engineers
