@@ -22,10 +22,10 @@ This repository contains all the files used for developing a classification mode
 This folder contains all data files used in the study.
 
 #### ecotoxicity_data.csv
-The full curated ecotoxicity database including all features and metadata used for model development.
+The full curated ecotoxicity dataset including all features and metadata used for model development.
 
 #### ecotoxicity_database.xlsx
-The raw ecotoxicity dataset compiled from literature, containing polymer composition descriptors and toxicity labels.
+The raw ecotoxicity database compiled from literature, containing polymer composition descriptors and toxicity labels.
 
 #### final_train_set_ecotoxicity.xlsx
 The final training set (80% of the dataset) after stratified splitting, used for model training and cross-validation.
