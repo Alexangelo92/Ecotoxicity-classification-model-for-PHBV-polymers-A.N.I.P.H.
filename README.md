@@ -42,7 +42,7 @@ Mutual information scores for each feature relative to the target variable, used
 ## Notebooks
 
 #### ecotoxicity_data_preprocess.ipynb
-Data preprocessing pipeline including missing value handling, IQR outlier detection, one-hot encoding, and feature scaling. All transformations are fitted exclusively on the training set.
+Exploratory data analysis and unit conversion for the raw ecotoxicity dataset.
 
 #### ecotoxicity_rf_classifier_no outliers.ipynb
 Main classification pipeline using the Gradient Boosting Classifier without outlier removal. Includes model selection, Optuna hyperparameter tuning, applicability domain assessment, and SHAP explainability analysis.
