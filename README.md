@@ -1,6 +1,6 @@
 # Ecotoxicity Classification Model for PHBV Polymers
 
-This repository contains all the files used for developing a classification model to predict the ecotoxicity of PHBV-based polymers using machine learning techniques.
+This repository contains all the files used for developing a classification model to predict the ecotoxicity of PHBV-based polymers using machine learning techniques in the ANIPH project.
 
 ## Table of Contents
 
