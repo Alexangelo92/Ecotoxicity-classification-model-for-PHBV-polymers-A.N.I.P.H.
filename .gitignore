@@ -4,3 +4,7 @@
 catboost_info/
 logs.log
 *.log
+.venv/
+venv/
+env/
+ml-env/
